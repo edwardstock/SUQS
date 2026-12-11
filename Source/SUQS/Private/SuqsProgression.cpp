@@ -277,7 +277,7 @@ bool USuqsProgression::AcceptQuest(FName QuestID, bool bResetIfFailed, bool bRes
 
 			if (!bReset)
 			{
-				UE_LOG(LogSUQS, Warning, TEXT("Ignoring request to accept quest %s because it has status %d"), *QuestID.ToString(), Quest->Status);
+				UE_LOG(LogSUQS, Warning, TEXT("Ignoring request to accept quest %s because it has status %d"), *QuestID.ToString(), static_cast<int32>(Quest->Status));
 				return false;
 			}
 
